@@ -1,43 +1,28 @@
-# PR 체크리스트
+# Pull Request Checklist
 
-Pull Request 제출 전 필수 확인 사항입니다.
+## Before Submitting
+- Code follows style guide
+- Tests pass locally
+- No merge conflicts
+- Branch is up-to-date with develop
+- Commit messages follow convention
 
-## ✅ 코드 품질
+## Description
+- Clear description of changes
+- References related issues
+- Screenshots if UI changes
 
-- [ ] 로컬에서 빌드/실행 성공
-- [ ] 커밋 메시지 규칙 준수
-- [ ] 코드 컴파일 에러 없음
-- [ ] 코딩 컨벤션 준수
+## Testing
+- Manual test results
+- Edge cases tested
+- No regressions
 
-## 🧪 테스트
+## Documentation
+- README updated if needed
+- API docs updated
+- Comments added for complex code
 
-- [ ] 단위 테스트 통과
-- [ ] 통합 테스트 통과
-- [ ] 주요 기능 수동 테스트 완료
-
-## 📝 문서
-
-- [ ] PR 제목이 명확하고 간결하며 간결함
-- [ ] PR 설명에 변경 사항 명시
-- [ ] 관련 이슈 번호 추가 (#123)
-- [ ] 스크린샷 또는 데모 필요시 첨부
-
-## 🔒 보안
-
-- [ ] 민감한 정보 노출 없음
-- [ ] API 키/비밀번호 하드코딩 없음
-- [ ] SQL Injection 취약점 없음
-
-## 🎯 기능
-
-- [ ] 요구사항 대비 모두 구현
-- [ ] 엣지 케이스 처리
-- [ ] 에러 핸들링 추가
-
-## 🛠️ 코드 리뷰
-
-- [ ] 리뷰어 2명 이상 지정
-- [ ] main과 충돌 해결
-- [ ] 불필요한 console.log 제거
-
-관련: [[코드 리뷰 가이드]](Code-Review-Guide)
+## Code Quality
+- No console logs
+- No debugging code
+- Proper error handling
