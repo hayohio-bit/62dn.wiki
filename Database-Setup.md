@@ -9,11 +9,11 @@ mysql -u root -p
 
 ### 2. 데이터베이스 생성
 ```sql
-CREATE DATABASE petmatching 
+CREATE DATABASE DN_Platform 
   CHARACTER SET utf8mb4 
   COLLATE utf8mb4_unicode_ci;
   
-USE petmatching;
+USE DN_Platform;
 ```
 
 ### 3. 사용자 생성 및 권한 부여
@@ -61,7 +61,7 @@ mysql -u petuser -p petmatching < backup.sql
 
 `.env` 파일의 데이터베이스 설정을 확인하세요:
 ```env
-SPRING_DATASOURCE_URL=jdbc:mysql://localhost:3306/petmatching
+SPRING_DATASOURCE_URL=jdbc:mysql://localhost:3306/DN_Platform
 SPRING_DATASOURCE_USERNAME=petuser
 SPRING_DATASOURCE_PASSWORD=password
 SPRING_JPA_HIBERNATE_DDL_AUTO=update
