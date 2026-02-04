@@ -1,8 +1,6 @@
 ---
 
-## 🐶 62dn Project Community
-
-**유기동물 입양/임보 AI 매칭 플랫폼 | Pet Adoption & Foster Care AI Matching Platform**
+유기동물 입양/임보 AI 매칭 플랫폼 | Pet Adoption & Foster Care AI Matching Platform
 
 ---
 
@@ -38,6 +36,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](https://g
 
 ---
 
-**Team**: [@hayohio-bit](https://github.com/hayohio-bit) • [@jhyeon9185](https://github.com/jhyeon9185) • [@cjoh0407-ctrl](https://github.com/cjoh0407-ctrl) • [@every-git](https://github.com/every-git) • [@claude](https://github.com/claude)
+**Team**: [@hayohio-bit](https://github.com/hayohio-bit) • [@jhyeon9185](https://github.com/jhyeon9185) • [@cjoh0407-ctrl](https://github.com/cjoh0407-ctrl) • [@every-git](https://github.com/every-git)
 
 **Last Updated**: February 2026
