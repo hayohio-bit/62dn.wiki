@@ -1,73 +1,34 @@
-# 첫 이슈 시작하기
+# Your First Issue
 
-팀원으로서 첫 번째 작업을 시작하는 방법을 단계적으로 배워봅시다.
+## 첫 이슈 시작하기
 
-## 📝 준비사항
+### Step 1: 이슈 선택
+1. GitHub Issues 탭에서 `good-first-issue` 레이블이 있는 이슈 선택
+2. 이슈 내용 읽고 요구사항 파악
 
-1. [[개발 환경 설정]](Dev-Environment-Setup) 완료
-2. [[Git 워크플로우 가이드]](GIT_WORKFLOW_GUIDE) 숙지
-3. IntelliJ IDEA 또는 VS Code 실행 준비
-
-## 🔍 Step 1: 이슈 찾기
-
-1. GitHub Issues 탭 열기
-2. "good first issue" 또는 "help wanted" 라벨 확인
-3. 팀장과 함께 이슈 검토하기
-4. 본인이 작업할 이슈 선택
-
-## 💻 Step 2: 브랜치 생성
-
+### Step 2: 개발 시작
 ```bash
-# main 브랜치로 이동
-git checkout main
-git pull origin main
-
-# 새로운 작업 브랜치 생성
-git checkout -b feature/이슈-번호-짧은설명
-# 예: git checkout -b feature/123-user-login
+git checkout develop
+git pull origin develop
+git checkout -b feature/your-issue-name
 ```
 
-## 🛠️ Step 3: 코드 작성
+### Step 3: 코드 작성
+- 코딩 컨벤션 참조: [Coding-Convention](./Coding-Convention)
+- 테스트 작성: [Testing-Guide](./Testing-Guide)
 
-- IDE에서 코드 변경
-- 정기적으로 `git status` 확인
-- 자주 커밋하기
-
-## 📤 Step 4: 커밋 및 푸시
-
+### Step 4: 커밋 & 푸시
 ```bash
 git add .
-git commit -m "feat: 변경 사항 설명"
-git push origin feature/123-user-login
+git commit -m "feat(module): describe your changes"
+git push origin feature/your-issue-name
 ```
 
-## 🔄 Step 5: Pull Request 생성
+### Step 5: Pull Request 생성
+1. GitHub에서 PR 생성
+2. PR 체크리스트 확인: [PR-Checklist](./PR-Checklist)
+3. 리뷰 대기
 
-1. GitHub에서 자동으로 나타나는 "Compare & pull request" 클릭
-2. PR 제목과 설명 작성
-3. [[PR 체크리스트]](PR-Checklist) 확인
-4. PR 생성
-
-## 👀 Step 6: 코드 리뷰
-
-- 팀원의 피드백 대기
-- [[코드 리뷰 가이드]](Code-Review-Guide) 참고
-- 필요시 수정 후 재커밋
-
-## ✅ Step 7: Merge
-
-- 리뷰 승인 후 Merge 완료
-- 로컬에서 main 브랜치로 돌아가기
-
-```bash
-git checkout main
-git pull origin main
-```
-
-## 🎯 팁
-
-- 작은 단위로 자주 커밋하기
-- 명확한 커밋 메시지 작성
-- 동료에게 물어보기를 두려워하지 않기
-
-다음: [[Git 충돌 해결]](Git-Conflict-Resolution) 가이드
+### Step 6: 코드 리뷰 & 수정
+- 리뷰어의 피드백 반영
+- 참조: [Code-Review-Guide](./Code-Review-Guide)
