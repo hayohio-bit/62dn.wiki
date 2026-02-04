@@ -1,176 +1,82 @@
-# 62dn 프로젝트 개요
+# Project Overview
 
-**2분 안에 프로젝트 이해하기**
+## 🐾 프로젝트 소개
+**62dn 프로젝트**는 유기동물 입양과 임보 활동을 지원하는 **AI 기반 매칭 플랫폼**입니다.
 
-## 📋 프로젝트 소개
+### 핵심 목표
+- 유기동물 보호소의 정보를 효율적으로 관리
+- 입양자/임보자와 적합한 동물을 AI로 매칭
+- 동물 복지 증진 및 입양률 향상
+- 사용자 친화적 인터페이스 제공
 
-**62dn 프로젝트**는 풀스택 웹 애플리케이션 개발을 통해 팀 협업, 설계, 구현, 배포의 전체 개발 사이클을 학습하는 **실습 프로젝트**입니다.
+## 📋 주요 기능
 
-### 프로젝트 목표
-- ✅ **실무 기반 개발 경험**: Spring Boot + React를 활용한 풀스택 개발
-- ✅ **팀 협업 문화**: Git 워크플로우, PR 리뷰, Conventional Commits 실습
-- ✅ **소프트웨어 아키텍처**: RESTful API 설계, DB 스키마 모델링
-- ✅ **DevOps 기초**: Docker, MySQL, 배포 프로세스 학습
+### 1. 동물 정보 관리
+- 유기동물의 기본정보, 건강상태, 성향 관리
+- 사진/비디오 업로드 및 태그 시스템
+- 상태 추적 (입양 대기, 입양 완료, 질병치료중 등)
 
----
+### 2. 사용자 프로필 및 매칭
+- 입양자/임보자의 선호도 프로필 구성
+- AI 알고리즘 기반 추천
+- 매칭 이력 관리
 
-## 🛠 기술 스택
+### 3. 입양 신청 관리
+- 입양/임보 신청서 작성
+- 심사 및 승인 프로세스
+- 계약서 생성 및 관리
+
+### 4. 커뮤니티 기능
+- 입양 후기/팁 공유
+- Q&A 게시판
+- 동물 관련 소식 공유
+
+## 🛠️ 기술 스택
 
 ### Backend
 - **Framework**: Spring Boot 3.4.2
 - **Language**: Java 21
-- **Database**: MySQL 8.x with ConnectorJ
-- **Security**: Spring Security + JWT (jjwt 0.12.5)
-- **API Documentation**: SpringDoc OpenAPI + Swagger UI
-- **Build Tool**: Gradle
+- **Database**: MySQL
+- **Security**: Spring Security + JWT
+- **API**: RESTful API with Swagger
 
 ### Frontend
 - **Framework**: React 18.2
 - **Language**: TypeScript
+- **Styling**: Tailwind CSS
 - **Build Tool**: Vite
-- **Styling**: Tailwind CSS, Framer Motion
-- **State Management**: Zustand, React Query (TanStack Query)
-- **HTTP Client**: Axios
+- **State Management**: Context API / Redux (planned)
 
-### Infrastructure
-- **Language Runtime**: JDK 21, Node.js 18
-- **Database**: MySQL 8.x
-- **Version Control**: Git + GitHub
+### Infrastructure (Planned)
+- **Deployment**: AWS EC2
+- **CI/CD**: GitHub Actions
+- **Container**: Docker
+- **Monitoring**: CloudWatch
 
----
+## 👥 팀 구성
+- **총 4명**
+  - Backend Lead: 유기동물 입양/임보 매칭 시스템 개발
+  - Frontend Lead: 사용자 인터페이스 개발
+  - DevOps/QA: 배포 및 테스트
+  - PM: 프로젝트 관리 및 기획
 
-## 📁 프로젝트 구조
+## 📅 개발 일정
+- **설계 단계**: 2026년 1월 - 기획, 아키텍처 설계
+- **개발 단계**: 2026년 2월 - 3월, 핵심 기능 구현
+- **테스트 단계**: 2026년 4월, QA 및 최적화
+- **배포**: 2026년 5월 예정
 
-```
-62dn-project-2026/
-├── backend/          # Spring Boot API 서버
-│   ├── src/
-│   ├── build.gradle
-│   └── .env.example
-├── frontend/         # React 클라이언트
-│   ├── src/
-│   ├── vite.config.ts
-│   └── .env.example
-├── docs/             # 문서 및 리소스
-│   ├── sql.txt       # Database 스키마
-│   └── GITWORKFLOW.md
-└── README.md         # 프로젝트 시작 가이드
-```
+## 📊 데이터베이스 스키마
+총 **15개 테이블**로 구성:
+- Users (사용자)
+- Animals (동물)
+- Adoptions (입양 신청)
+- Matches (매칭 이력)
+- etc.
 
----
+자세한 사항은 [Database-Schema](./Database-Schema) 참조
 
-## 🚀 빠른 시작
-
-### 1단계: 저장소 클론
-```bash
-git clone https://github.com/hayohio-bit/62dn-project-2026.git
-cd 62dn-project-2026
-```
-
-### 2단계: 환경 설정
-
-**Backend 설정** (`.env` 파일 생성)
-```env
-DB_USERNAME=root
-DB_PASSWORD=your_mysql_password
-JWT_SECRET=your_jwt_secret_key_32chars_minimum
-```
-
-**Frontend 설정** (`.env` 파일 생성)
-```env
-VITE_API_BASE_URL=http://localhost:8080/api
-VITE_MAP_API_KEY=your_map_api_key
-```
-
-### 3단계: 데이터베이스 초기화
-- `docs/sql.txt`의 SQL 스크립트를 MySQL에서 실행
-- 스키마: users, animals, shelters, adoptions, boards, donations, volunteers 등
-
-### 4단계: 애플리케이션 실행
-
-**Backend**
-```bash
-cd backend
-./gradlew bootRun
-# Swagger UI: http://localhost:8080/swagger-ui/index.html
-```
-
-**Frontend**
-```bash
-cd frontend
-npm install
-npm run dev
-# 접속: http://localhost:5173
-```
-
----
-
-## 📚 주요 문서
-
-| 문서 | 설명 |
-|------|------|
-| [프로젝트 개요](https://github.com/hayohio-bit/62dn-project-2026/wiki/Project-Overview) | 2분 안에 프로젝트 이해하기 |
-| [개발 환경 설정](https://github.com/hayohio-bit/62dn-project-2026/wiki/Dev-Environment-Setup) | JDK, MySQL, Node.js 세팅 가이드 |
-| [Git 워크플로우 가이드](https://github.com/hayohio-bit/62dn-project-2026/wiki/GIT_WORKFLOW_GUIDE) | 브랜칭/커밋/PR 필수 규칙 ⭐ |
-| [첫 이슈 시작하기](https://github.com/hayohio-bit/62dn-project-2026/wiki/First-Issue-Guide) | 실습으로 배우는 팀 협업 |
-
----
-
-## 🎯 핵심 특징
-
-### 1️⃣ **Conventional Commits** 표준화
-```
-feat(auth): JWT 로그인 기능 추가
-fix(animal): null pointer exception 해결
-docs(readme): 설치 가이드 업데이트
-refactor(api): 헬퍼 함수 추출
-chore(deps): Spring Boot 버전 업데이트
-```
-
-### 2️⃣ **GitHub Flow 워크플로우**
-```
-main (프로덕션)
-├── feature/기능명
-├── fix/버그명
-└── hotfix/긴급수정
-```
-- 모든 변경사항은 브랜치에서 시작
-- PR 리뷰 필수 (1명 이상 승인)
-- CI/CD 체크 후 머지
-
-### 3️⃣ **팀 협업 문화**
-- CODEOWNERS: 특정 파일 변경 시 자동 리뷰어 지정
-- PR 템플릿: 변경사항 명확하게 문서화
-- 이슈 기반 작업: 백로그 → 이슈 → PR → 완료
-
----
-
-## 💻 개발 환경 요구사항
-
-| 도구 | 버전 |
-|------|------|
-| JDK | 21 |
-| Node.js | 18 |
-| MySQL | 8.x |
-| Git | 최신 |
-
----
-
-## 📖 다음 단계
-
-1. **로컬 환경 설정**: [개발 환경 설정 가이드](https://github.com/hayohio-bit/62dn-project-2026/wiki/Dev-Environment-Setup) 참고
-2. **Git 워크플로우 이해**: [Git 워크플로우 가이드](https://github.com/hayohio-bit/62dn-project-2026/wiki/GIT_WORKFLOW_GUIDE) 꼭 읽기 ⭐
-3. **첫 이슈 도전**: [첫 이슈 시작하기](https://github.com/hayohio-bit/62dn-project-2026/wiki/First-Issue-Guide) 가이드 따라하기
-4. **API 문서 확인**: 로컬에서 실행 후 `http://localhost:8080/swagger-ui/index.html` 접속
-
----
-
-## 📞 문의 및 도움
-
-- 🐛 **버그 리포트**: [GitHub Issues](https://github.com/hayohio-bit/62dn-project-2026/issues)
-- 💬 **질문/토론**: [GitHub Discussions](https://github.com/hayohio-bit/62dn-project-2026/discussions)
-- 👥 **팀 협업**: 팀 회의 또는 Slack에서 소통
-
----
-
-**Happy Coding! 🚀**
+## 🚀 시작하기
+1. [개발 환경 설정](./Dev-Environment-Setup)
+2. [Git 워크플로우 가이드](./GIT_WORKFLOW_GUIDE)
+3. [첫 이슈 시작하기](./First-Issue-Guide)
