@@ -1,7 +1,5 @@
 # FAQ - 자주 묻는 질문
 
-팀원들이 자주 묻는 질문과 답변입니다.
-
 ## 🛠️ 환경 설정
 
 ### Q: MySQL 연결이 안 됩니다
@@ -9,7 +7,7 @@
 **A:** 다음을 확인하세요:
 1. MySQL 서비스가 실행 중인가요? `mysql.server status`
 2. `application.yml`의 비밀번호가 맞나요?
-3. 데이터베이스 `petmatch_db`가 생성되어 있나요?
+3. 데이터베이스가 생성되어 있나요?
 
 ### Q: JDK 버전 문제
 
@@ -21,7 +19,7 @@ java -version
 
 ### Q: npm install 실패
 
-**A:** 캠시 삭제 후 재시도:
+**A:** 캐시 삭제 후 재시도:
 ```bash
 rm -rf node_modules package-lock.json
 npm cache clean --force
