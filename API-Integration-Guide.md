@@ -1,4 +1,4 @@
-# API 뇌날 가이드
+# API 통합 가이드
 
 ## 백엔드 - 프론트엔드 연동
 
@@ -9,7 +9,7 @@ Frontend: http://localhost:5173
 ### Swagger UI
 http://localhost:8080/api/swagger-ui.html
 
-## REST API 조댈
+## REST API 설계
 
 ### 인증
 POST /api/auth/signup
@@ -28,7 +28,7 @@ PUT /api/matchings/{id}/approve
 
 ## JWT 인증
 
-Authorization 헬더에 Bearer 토큰을 전달한다.
+Authorization 헤더에 Bearer 토큰을 전달한다.
 
 ## CORS 설정
 
