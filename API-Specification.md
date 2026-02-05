@@ -1,52 +1,40 @@
-# API 명세
+# API Specification
 
-## RESTful API 엔드포인트
+## RESTful API Endpoints
 
-### 사용자 인증
-| Method | Endpoint | 설명 | Auth |
-|--------|----------|------|----- |
-| POST | /api/auth/signup | 회원가입 | No |
-| POST | /api/auth/login | 로그인 | No |
-| GET | /api/auth/me | 내 정보 조회 | Yes |
+### Animals
 
-### 동물 관리
-| Method | Endpoint | 설명 | Auth |
-|--------|----------|------|----- |
-| GET | /api/animals | 목록 조회 | No |
-| GET | /api/animals/{id} | 상세 조회 | No |
-| POST | /api/animals | 등록 | Admin |
-| PUT | /api/animals/{id} | 수정 | Admin |
-| DELETE | /api/animals/{id} | 삭제 | Admin |
+- GET /api/animals - List all animals
+- GET /api/animals/:id - Get animal details
+- POST /api/animals - Create animal
+- PUT /api/animals/:id - Update animal
+- DELETE /api/animals/:id - Delete animal
 
-### 매칭
-| Method | Endpoint | 설명 | Auth |
-|--------|----------|------|----- |
-| GET | /api/matchings | 내 매칭 목록 | Yes |
-| POST | /api/matchings | 매칭 요청 | Yes |
-| PUT | /api/matchings/{id}/approve | 승인 | Admin |
+### Adoptions
 
-## 요청/응답 예시
+- GET /api/adoptions - List adoptions
+- POST /api/adoptions - Create adoption request
+- PUT /api/adoptions/:id - Update adoption status
 
-### 회원가입
-**Request**
-```json
-POST /api/auth/signup
-{
-  "email": "user@example.com",
-  "password": "password123",
-  "name": "이름"
-}
-```
+### Authentication
 
-**Response**
-```json
-{
-  "id": 1,
-  "email": "user@example.com",
-  "name": "이름",
-  "role": "USER"
-}
-```
+- POST /api/auth/signup - User registration
+- POST /api/auth/login - User login
+- POST /api/auth/logout - User logout
+- POST /api/auth/refresh - Refresh token
 
-## 에러 코드
-자세한 내용은 [Error Code Reference](./Error-Code-Reference)를 참조하세요.
+### Users
+
+- GET /api/users/:id - Get user profile
+- PUT /api/users/:id - Update user profile
+- DELETE /api/users/:id - Delete user account
+
+## Response Status Codes
+
+- 200 OK - Successful request
+- 201 Created - Resource created
+- 400 Bad Request - Invalid input
+- 401 Unauthorized - Authentication required
+- 403 Forbidden - Access denied
+- 404 Not Found - Resource not found
+- 500 Internal Server Error - Server error
