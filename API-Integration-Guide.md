@@ -1,35 +1,64 @@
-# API 통합 가이드
+# API Integration Guide
 
-## 백엔드 - 프론트엔드 연동
+## Backend-Frontend Integration
 
-### 기본 설정
-- Backend API: http://localhost:8080/api
-- Frontend: http://localhost:5173
+### Base URL
 
-### Swagger UI
-- http://localhost:8080/api/swagger-ui.html
+- **Development**: `http://localhost:8080/api`
+- **Production**: `https://api.adoption-platform.com`
 
-## REST API 설계
+### Frontend Development Server
+- `http://localhost:5173`
 
-### 인증
+## Authentication
+
+### JWT Bearer Token
+
+```
+Authorization: Bearer {token}
+```
+
+## Common Response Format
+
+```json
+{
+  "success": true,
+  "data": {},
+  "message": "Success"
+}
+```
+
+## Error Response
+
+```json
+{
+  "success": false,
+  "error": "ERROR_CODE",
+  "message": "Error message"
+}
+```
+
+## Swagger Documentation
+
+- [http://localhost:8080/api/swagger-ui.html](http://localhost:8080/api/swagger-ui.html)
+
+## REST API Endpoints
+
+### Authentication
 - POST /api/auth/signup
 - POST /api/auth/login
 - GET /api/auth/me
 
-### 동물
+### Animals
 - GET /api/animals
 - GET /api/animals/{id}
 - POST /api/animals
 
-### 매칭
+### Matching
 - GET /api/matchings
 - POST /api/matchings
 - PUT /api/matchings/{id}/approve
 
-## JWT 인증
+## CORS Configuration
 
-- Authorization 헤더에 Bearer 토큰을 전달한다.
-
-## CORS 설정
-
-- Spring Boot 애플리케이션에 CORS 설정이 되어 있습니다.
+- Spring Boot application has CORS configuration enabled
